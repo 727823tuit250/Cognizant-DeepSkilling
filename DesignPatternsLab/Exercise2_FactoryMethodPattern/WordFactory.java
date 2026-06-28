@@ -1,0 +1,7 @@
+package Exercise2_FactoryMethodPattern;
+
+public class WordFactory extends DocumentFactory {
+    public Document createDocument() {
+        return new WordDocument();
+    }
+}
