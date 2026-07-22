@@ -1,0 +1,14 @@
+Angular workspace notes (Hands-On 1)
+
+angular.json: CLI workspace configuration; it defines build, serve, and test targets.
+tsconfig.json: base TypeScript compiler options shared by application and tests.
+tsconfig.app.json: TypeScript entry configuration used when compiling the browser application.
+package.json: project metadata, npm scripts, and runtime/development dependencies.
+src/main.ts: application entry point; bootstraps the standalone root component.
+src/app/app.ts: standalone replacement for AppModule; it provides components and application services.
+src/index.html: host HTML document that contains the app root element.
+
+Production budgets in angular.json warn at 500 kB / error at 1 MB for the initial bundle and warn at 4 kB / error at 8 kB for any component stylesheet. They help catch unexpectedly large output before deployment.
+
+After `npm run build`, compiled browser output is written to dist/student-course-portal/browser. The JavaScript bundles there contain the compiled application code; the main application bundle is the primary compiled code entry.
+

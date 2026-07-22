@@ -1,23 +1,23 @@
-# Maven
+# Node
+node_modules/
+
+# Angular
+.angular/
+dist/
+
+# React
+build/
+
+# Java
 target/
+*.class
 
 # VS Code
 .vscode/
 
-# Eclipse
-.project
-.classpath
-.settings/
-
-# IntelliJ
-.idea/
-
-# Java
-*.class
-
 # Logs
 *.log
 
-# OS files
-Thumbs.db
+# OS
 .DS_Store
+Thumbs.db
